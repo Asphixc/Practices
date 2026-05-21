@@ -1,0 +1,14 @@
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\bin\Debug\CompanyCRUD.exe.config
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\bin\Debug\CompanyCRUD.exe
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\bin\Debug\CompanyCRUD.pdb
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\CompanyCRUD.csproj.AssemblyReference.cache
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\MainWindow.baml
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\MainWindow.g.cs
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\App.g.cs
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\CompanyCRUD_MarkupCompile.cache
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\CompanyCRUD.g.resources
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\CompanyCRUD.Properties.Resources.resources
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\CompanyCRUD.csproj.GenerateResource.cache
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\CompanyCRUD.csproj.CoreCompileInputs.cache
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\CompanyCRUD.exe
+C:\Users\Роман\source\repos\CompanyCRUD\CompanyCRUD\obj\Debug\CompanyCRUD.pdb
